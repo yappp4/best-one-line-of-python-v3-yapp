@@ -1,6 +1,6 @@
-[![make.fun](https://make.fun/badge/u-mfnakmal-best-one-line-of-python-04eb5875/yappp4/best-one-line-of-python-v3-yapp.svg)](https://make.fun/c/u-mfnakmal-best-one-line-of-python-04eb5875)
-[![rank](https://make.fun/badge/u-mfnakmal-best-one-line-of-python-04eb5875/yappp4/best-one-line-of-python-v3-yapp/rank.svg)](https://make.fun/c/u-mfnakmal-best-one-line-of-python-04eb5875)
-[![reward](https://make.fun/badge/u-mfnakmal-best-one-line-of-python-04eb5875/yappp4/best-one-line-of-python-v3-yapp/reward.svg)](https://make.fun/c/u-mfnakmal-best-one-line-of-python-04eb5875)
+[![Best One Line of Python v3](https://make.fun/badge/u-mfnakmal-best-one-line-of-python-04eb5875.svg)](https://make.fun/bounty/u-mfnakmal-best-one-line-of-python-04eb5875)
+[![Rank](https://make.fun/badge/u-mfnakmal-best-one-line-of-python-04eb5875/yappp4/best-one-line-of-python-v3-yapp/rank.svg)](https://make.fun/bounty/u-mfnakmal-best-one-line-of-python-04eb5875)
+[![Reward](https://make.fun/badge/u-mfnakmal-best-one-line-of-python-04eb5875/yappp4/best-one-line-of-python-v3-yapp/reward.svg)](https://make.fun/bounty/u-mfnakmal-best-one-line-of-python-04eb5875)
 
 # Best One Line of Python v3 — one sieve, a whole prime census
 
